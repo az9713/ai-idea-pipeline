@@ -34,6 +34,8 @@ npm run lint
 
 For the complete process, decisions, QA record, budget controls, and hosting forks, read [DEVELOPMENT_JOURNEY.md](./DEVELOPMENT_JOURNEY.md).
 
+The reusable public workflow is available as a sanitized [master prompt](./master_prompt.md). Account balances, quotas, reserve values, credentials, personal information, and private reference assets have been removed from that template.
+
 ## Status
 
 Every product, brand name, image, specification, and demonstration in FORM/447 is fictional. Nothing shown is manufactured, certified, endorsed, tested, or offered for sale.
